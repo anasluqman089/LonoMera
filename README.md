@@ -47,6 +47,10 @@ When unplugged, it works as an instant camera saving 2MP JPEGs to an internal mi
    * Hold the **BOOT** button on the XIAO while plugging in USB-C, then click **Upload**.
 3. **Focus Calibration:**
    * Twist the notched M12 lens barrel until objects at ~1.5 meters appear sharp in test captures, then secure the lens threads before closing the 3D-printed shell.
+  
+## CAD
+
+onshape link - https://cad.onshape.com/documents/acc14d4ea938006c643b3ef8/w/1177e26937aade1b7d64faee/e/13c2f35e02980aa92d1ce774?renderMode=0&uiState=6b1d14cc2046cd22cd992bff
 
 ## BOM
 
