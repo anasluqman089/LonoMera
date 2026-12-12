@@ -1,16 +1,23 @@
-part name,quantity,unit price,total price,buy link
-4.7uF 16V 0603 Capacitor (CL10A475KO8NNNC),1,$0.0138,$0.0138,https://lcsc.com
-100nF 16V 0402 Capacitor (CL05B104KO5NNNC),2,$0.0021,$0.0042,https://lcsc.com
-1uF 50V 0805 Capacitor (CL21B105KBFNNNE),1,$0.0280,$0.0280,https://lcsc.com
-100nF 50V 0805 Capacitor (CC0805KRX7R9BB104),1,$0.0138,$0.0138,https://lcsc.com
-1uF 25V 0402 Capacitor (CL05A105KA5NQNC),4,$0.0055,$0.0220,https://lcsc.com
-WS2812B-B/W Addressable RGB LED,1,$0.1048,$0.1048,https://lcsc.com
-Hirose DM3D-SF MicroSD Card Connector,1,$0.6517,$0.6517,https://lcsc.com
-Hirose FH12-24S-0.5SH(55) 24P 0.5mm FPC Connector,1,$0.3876,$0.3876,https://lcsc.com
-10k 0402 Resistor (0402WGF1002TCE),5,$0.0010,$0.0050,https://lcsc.com
-20k 0402 Resistor (0402WGF2002TCE),1,$0.0010,$0.0010,https://lcsc.com
-4.7k 0402 Resistor (0402WGF4701TCE),2,$0.0012,$0.0024,https://lcsc.com
-Alps SKRTLAE010 Side-Push Tactile Switch,1,$0.0745,$0.0745,https://lcsc.com
-MICRONE ME6211C12M5G-N 1.2V LDO Regulator,1,$0.0624,$0.0624,https://lcsc.com
-MICRONE ME6211C28M5G-N 2.8V LDO Regulator,1,$0.0654,$0.0654,https://lcsc.com
-Seeed Studio XIAO ESP32-S3 Plus,1,$7.9000,$7.9000,https://lcsc.com
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+4.7uF 16V 0603 Capacitor (CL10A475KO8NNNC),Part,1,0.14,0.14,https://www.digikey.my/en/products/detail/samsung-electro-mechanics/CL10A475KO8NNNC/3887442?s=N4IgTCBcDaIMIBkCMAGAggFgOwFYDSA8gBwByZcIAugL5A,,Grant,
+100nF 16V 0402 Capacitor (CL05B104KO5NNNC),Part,2,0.10,0.20,https://www.digikey.my/en/products/detail/samsung-electro-mechanics/CL05B104KO5NNNC/3886659?s=N4IgTCBcDaIMIBkAMBWAQgRiQFgNIHkUA5EuEAXQF8g,,Grant,
+1uF 50V 0805 Capacitor (CL21B105KBFNNNE),Part,1,0.14,0.14,https://www.digikey.my/en/products/detail/samsung-electro-mechanics/CL21B105KBFNNNE/3886687?s=N4IgTCBcDaIMIBkwEYBCyAMBWA0qgYgHLECiIAugL5A,,Grant,
+100nF 50V 0805 Capacitor (CC0805KRX7R9BB104),Part,1,0.18,0.18,https://www.digikey.my/en/products/detail/yageo/CC0805KRX7R9BB104/302874?s=N4IgTCBcDaIMJwAwA5EFYDSAlAGgdiwE4AhYgRkQBYQBdAXyA,,Grant,
+1uF 25V 0402 Capacitor (CL05A105KA5NQNC),Part,4,0.19,0.76,https://www.digikey.my/en/products/detail/samsung-electro-mechanics/CL05A105KA5NQNC/3887103?s=N4IgTCBcDaIMIBkAMBWAggRlQaTSgcgIr5wgC6AvkA,,Grant,
+WS2812B-B/W Addressable RGB LED,Part,1,0.85,0.85,https://www.digikey.my/en/products/detail/sparkfun-electronics/COM-24837/22321085?s=N4IgTCBcDaIOoGUwA4CMYBCIC6BfIA,,Grant,
+Hirose DM3D-SF MicroSD Card Connector,Part,1,2.32,2.32,https://www.digikey.my/en/products/detail/hirose-electric-co-ltd/DM3D-SF/1786510?s=N4IgTCBcDaIBIEsBOB7AzgUwAQBECyAzDgLQDKAYlnggMaqk4gC6AvkA,,Grant,
+Hirose FH12-24S-0.5SH(55) 24P 0.5mm FPC Connector,Part,1,2.41,2.41,https://www.digikey.my/en/products/detail/hirose-electric-co-ltd/FH12-24S-0-5SH-55/1110322?s=N4IgTCBcDaIBIEsBOB7AzgUwAQDE4EYwBaMAFgGUiAGAOgFZy4AKOugSizIAUta6BbfiAC6AXyA,,Grant,
+10k 0402 Resistor (RC0402FR-0710KL),Part,5,0.10,0.50,https://www.digikey.my/en/products/detail/yageo/RC0402FR-0710KL/726523?s=N4IgTCBcDaIEoGEAMAWJYBicC0SDsAjEgNIAyIAugL5A,,Grant,
+20k 0402 Resistor (RC0402FR-0720KL),Part,1,0.10,0.10,https://www.digikey.my/en/products/detail/yageo/RC0402FR-0720KL/726557?s=N4IgTCBcDaIEoGEAMAWJYBicC0SDsYSA0gDIgC6AvkA,,Grant,
+4.7k 0402 Resistor (RC0402FR-074K7L),Part,2,0.10,0.20,https://www.digikey.my/en/products/detail/yageo/RC0402FR-074K7L/2827563?s=N4IgTCBcDaIEoGEAMAWJYBicC0SDsKA0ngDIgC6AvkA,,Grant,
+Alps SKRTLAE010 Side-Push Tactile Switch,Part,1,0.19,0.19,https://www.digikey.my/en/products/detail/alps-alpine/SKRTLAE010/19529044?s=N4IgTCBcDaIAQGUDSAlAKgGQIIFEAMAjHiALoC%2BQA,,Grant,
+AP2127K-1.2TRG1 1.2V LDO Regulator,Part,1,0.23,0.23,https://www.digikey.my/en/products/detail/diodes-incorporated/AP2127K-1-2TRG1/4470782?s=N4IgTCBcDaIAQB0AuBBACmAjGA7AaQFpMA6MAFQCUBxTEAXQF8g,,Grant,
+AP2127K-2.8TRG1 2.8V LDO Regulator,Part,1,0.21,0.21,https://www.digikey.my/en/products/detail/diodes-incorporated/AP2127K-2-8TRG1/4570641?s=N4IgTCBcDaIAQB0AuBBACmAjGA7AaQFowA6ADgBUAlAcUxAF0BfIA,,Grant,
+Seeed Studio XIAO ESP32-S3 Plus,Part,1,10.72,10.72,https://www.aliexpress.com/item/1005013027877464.html,,Grant,
+0v2640 2mp,Part,1,8.71,8.71,https://www.aliexpress.com/item/1005012553931763.html,,Grant,
+3D Printed Enclosure,3D printed,1,5.00,5.00,https://printlegion.hackclub.com/,,Grant,
+PCB Fabrication,PCB,1,4.00,4.00,https://jlcpcb.com/,,Grant,
+PCB Assembly,PCB,1,63.41,63.41,https://jlcpcb.com/,,Grant,
+JLCPCB shipping Fee (UPS Worldwide Express Saver),Shipping,1,9.10,9.10,https://jlcpcb.com/,,Grant,
+Total,,,,109.37,,,,
+
